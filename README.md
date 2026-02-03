@@ -1,33 +1,32 @@
 # Address Book API
 
-## Description
-A FastAPI-based Address Book API that allows users to:
-- Create an address
-- List all addresses
-- Delete an address
-- Find nearby addresses using latitude, longitude, and distance
+This project is a simple Address Book API built using FastAPI and SQLite.
+
+The API allows users to store address coordinates (latitude and longitude)
+and fetch addresses within a given distance from a location.
 
 ## Tech Stack
-- Python
+- Python 3
 - FastAPI
-- SQLAlchemy
 - SQLite
-- Pydantic
-- Geopy
+- SQLAlchemy
 
-## Setup Instructions
-1. Create virtual environment
-2. Install dependencies
-3. Run the application
+## How to run the application
 
-## Run Command
+1. Clone the repository
+git clone https://github.com/jk1824/Address_Book.git
+cd address_book
+
+2. Create virtual environment
+python -m venv venv
+venv\Scripts\activate
+
+3. Install dependencies
+pip install -r requirements.txt
+
+4. Run the server
 uvicorn app.main:app --reload
 
-## API Endpoints
-POST /addresses  
-GET /addresses  
-DELETE /addresses/{id}  
-GET /addresses/nearby?latitude=&longitude=&distance_km=
-
-## Sample Request
-GET /addresses/nearby?latitude=12.97&longitude=77.59&distance_km=5
+## API Docs
+Swagger UI is available at:
+http://127.0.0.1:8000/docs

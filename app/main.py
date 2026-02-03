@@ -1,3 +1,5 @@
+print("MAIN APP FILE LOADED")
+
 from fastapi import FastAPI, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 from typing import List

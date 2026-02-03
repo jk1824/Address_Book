@@ -14,7 +14,9 @@ def get_all_addresses(db: Session):
 
 def delete_address(db: Session, address_id: int):
     address = db.query(Address).filter(Address.id == address_id).first()
-    if address:
-        db.delete(address)
-        db.commit()
+    if not address:
+        return None
+
+    db.delete(address)
+    db.commit()
     return address
